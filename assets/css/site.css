@@ -1256,3 +1256,9 @@ footer.site-footer{background:var(--slate); color:var(--silver-on-slate); paddin
   .cal-weekhead span{font-size:.62rem;}
   .cal-cell{min-height:64px;}
 }
+
+/* ---- SEO internal-link strip in footer ---- */
+.footer-areas{padding:20px 0 4px; font-size:.82rem; color:rgba(196,196,196,.55); line-height:1.9;}
+.footer-areas span{color:var(--gold-bright); font-family:var(--mono); font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; margin-right:6px;}
+.footer-areas a{color:var(--silver-on-slate); text-decoration:none;}
+.footer-areas a:hover{color:var(--gold-bright);}
