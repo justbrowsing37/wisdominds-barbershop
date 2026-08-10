@@ -49,7 +49,7 @@ header.site{
   -webkit-backdrop-filter:blur(8px);
   position:sticky; top:0; z-index:20;
   background:var(--header-bg-fallback);
-  background:color-mix(in srgb, var(--bg) 90%, transparent);
+  background:color-mix(in srgb, var(--bg) 96%, transparent);
   backdrop-filter:blur(8px);
   border-bottom:1px solid var(--hairline);
 }
@@ -1262,3 +1262,8 @@ footer.site-footer{background:var(--slate); color:var(--silver-on-slate); paddin
 .footer-areas span{color:var(--gold-bright); font-family:var(--mono); font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; margin-right:6px;}
 .footer-areas a{color:var(--silver-on-slate); text-decoration:none;}
 .footer-areas a:hover{color:var(--gold-bright);}
+
+/* Gift cards: 4-across so the 4th card doesn't orphan (services-grid is 3-col) */
+.services-grid.gift-grid{grid-template-columns:repeat(4,1fr);}
+@media (max-width:900px){ .services-grid.gift-grid{grid-template-columns:repeat(2,1fr);} }
+@media (max-width:520px){ .services-grid.gift-grid{grid-template-columns:1fr;} }
